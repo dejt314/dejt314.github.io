@@ -408,7 +408,7 @@ ul { list-style: none; }
   font-weight: 400;
   line-height: 1.45;
 }
-.hero-partner strong { font: inherit; font-weight: 700; color: var(--navy-dark); }
+.hero-partner strong { font: inherit; font-weight: 700; color: var(--navy); }
 @media (min-width: 1024px) {
   .hero-partner {
     grid-template-columns: minmax(0, 1fr) max-content minmax(max-content, 1fr);
